@@ -1,0 +1,23 @@
+# Python environments and generated files
+.venv/
+vnv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and databases
+.env
+.env.*
+!.env.example
+db/*.sqlite
+db/*.db
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Course materials are not part of the application source
+/*.pptx

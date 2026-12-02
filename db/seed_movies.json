@@ -1,0 +1,65 @@
+[
+  {
+    "title": "El viaje de Chihiro",
+    "overview": "Chihiro busca volver a casa tras entrar en un mundo magico.",
+    "year": 2001,
+    "rating": 8.6,
+    "category": "Animacion"
+  },
+  {
+    "title": "Parasitos",
+    "overview": "Una familia consigue trabajo en la casa de otra familia.",
+    "year": 2019,
+    "rating": 8.5,
+    "category": "Suspenso"
+  },
+  {
+    "title": "Coco: el viaje",
+    "overview": "Miguel descubre un mundo familiar durante el Dia de Muertos.",
+    "year": 2017,
+    "rating": 8.4,
+    "category": "Animacion"
+  },
+  {
+    "title": "Matrix",
+    "overview": "Neo descubre que su realidad es una simulacion.",
+    "year": 1999,
+    "rating": 8.7,
+    "category": "Ciencia Ficcion"
+  },
+  {
+    "title": "Volver al futuro",
+    "overview": "Marty viaja al pasado y cambia el rumbo de su familia.",
+    "year": 1985,
+    "rating": 8.5,
+    "category": "Aventura"
+  },
+  {
+    "title": "Gladiador",
+    "overview": "Un general romano busca justicia en la arena.",
+    "year": 2000,
+    "rating": 8.5,
+    "category": "Accion"
+  },
+  {
+    "title": "La llegada",
+    "overview": "Una linguista intenta descifrar un mensaje extraterrestre.",
+    "year": 2016,
+    "rating": 7.9,
+    "category": "Drama"
+  },
+  {
+    "title": "Jurassic Park",
+    "overview": "Un parque de dinosaurios se vuelve peligroso.",
+    "year": 1993,
+    "rating": 8.1,
+    "category": "Aventura"
+  },
+  {
+    "title": "cars 2",
+    "overview": "pelicula animada de carros",
+    "year": 2003,
+    "rating": 5.0,
+    "category": "animada"
+  }
+]

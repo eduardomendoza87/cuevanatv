@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  color-scheme: dark;
+  --background: #090c12;
+  --panel: #111722;
+  --panel-raised: #151d2a;
+  --border: #263142;
+  --text: #f3f5f8;
+  --muted: #929cad;
+  --accent: #73e2ad;
+  --accent-dark: #183e31;
+  --danger: #ff8291;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 340px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 82% 0%, #163a302b, transparent 34rem),
+    var(--background);
+  color: var(--text);
+  font: 15px/1.5 "DM Sans", sans-serif;
+}
+
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+.hidden { display: none !important; }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  padding: 0 max(6vw, 22px);
+  border-bottom: 1px solid #ffffff0d;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font: 800 20px "Manrope", sans-serif;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--accent);
+  color: #0c1712;
+  font-size: 15px;
+}
+
+.brand-light { color: var(--accent); }
+.topbar-caption, .eyebrow { color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: 1.7px; }
+
+.page-shell { width: min(1120px, 88vw); margin: 0 auto; }
+.hero { max-width: 650px; padding: 68px 0 42px; }
+.hero h1 { margin: 12px 0; font: 800 clamp(34px, 5vw, 54px)/1.14 "Manrope", sans-serif; letter-spacing: -2px; }
+.hero h1 span { color: var(--accent); }
+.hero-copy, .muted { color: var(--muted); }
+.hero-copy { max-width: 500px; margin: 14px 0 0; }
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #151d29, #0f141d 75%);
+  box-shadow: 0 18px 56px #00000024;
+}
+
+.login-panel {
+  display: grid;
+  grid-template-columns: 1fr minmax(270px, 390px);
+  gap: 40px;
+  align-items: center;
+  padding: 30px 34px;
+  margin-bottom: 80px;
+}
+
+h2, h3 { margin: 3px 0 8px; font-family: "Manrope", sans-serif; }
+h2 { font-size: 26px; }
+h3 { font-size: 19px; }
+.login-panel .muted, .form-panel .muted { margin: 0; font-size: 13px; }
+
+label { display: block; margin: 13px 0 6px; color: #d7dce5; font-size: 12px; font-weight: 600; }
+input, textarea {
+  width: 100%;
+  border: 1px solid #303b4c;
+  border-radius: 8px;
+  outline: 0;
+  background: #0b1018;
+  color: var(--text);
+  padding: 11px 12px;
+  transition: border-color .15s, box-shadow .15s;
+}
+input:focus, textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px #73e2ad1c; }
+input::placeholder { color: #667184; }
+textarea { resize: vertical; }
+
+.button { display: inline-flex; min-height: 40px; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 8px; padding: 9px 14px; font-weight: 700; transition: transform .15s, background .15s; }
+.button:hover { transform: translateY(-1px); }
+.button-primary { background: var(--accent); color: #102017; }
+.button-primary:hover { background: #8cf0bd; }
+.button-secondary { border: 1px solid #354154; background: #1a2331; color: var(--text); }
+.button-secondary:hover, .button-quiet:hover { background: #253144; }
+.button-quiet { border: 1px solid transparent; background: transparent; color: #cad1dc; }
+.full-width { width: 100%; margin-top: 20px; }
+
+.section-heading, .list-heading, .form-actions, .field-row, .filter-form { display: flex; align-items: center; }
+.section-heading { justify-content: space-between; margin: 8px 0 20px; }
+.section-heading h2 { margin-bottom: 0; }
+.count-badge { border: 1px solid #315947; border-radius: 99px; background: #13251e; color: var(--accent); padding: 7px 12px; font-size: 12px; }
+.catalog-grid { display: grid; grid-template-columns: minmax(260px, 340px) minmax(0, 1fr); gap: 18px; padding-bottom: 64px; }
+.form-panel, .list-panel { padding: 23px; }
+.field-row { gap: 12px; }
+.field-row > div { flex: 1; min-width: 0; }
+.form-actions { gap: 9px; margin-top: 18px; }
+.list-heading { justify-content: space-between; gap: 18px; margin-bottom: 12px; }
+.list-heading h3 { margin-bottom: 0; white-space: nowrap; }
+.filter-form { gap: 6px; }
+.filter-form input { width: 150px; padding: 9px; font-size: 12px; }
+.filter-form .button { min-height: 36px; padding: 7px 10px; font-size: 12px; }
+.status-message { min-height: 22px; color: var(--accent); font-size: 12px; }
+.status-message.error { color: var(--danger); }
+.empty-state { padding: 36px 12px; color: var(--muted); text-align: center; }
+.movie-list { display: grid; gap: 9px; }
+.movie-card { display: flex; align-items: center; justify-content: space-between; gap: 16px; border: 1px solid #293445; border-radius: 11px; background: #101721; padding: 13px 14px; }
+.movie-card h4 { margin: 0; font: 700 14px "Manrope", sans-serif; }
+.movie-meta { margin: 4px 0 0; color: var(--muted); font-size: 11px; }
+.movie-overview { margin: 5px 0 0; color: #c1c8d2; font-size: 12px; }
+.movie-actions { display: flex; flex: 0 0 auto; gap: 5px; }
+.movie-actions .button { min-height: 33px; padding: 6px 9px; font-size: 11px; }
+.delete-button { color: var(--danger); }
+.footer { border-top: 1px solid #ffffff0d; padding: 22px; color: #707c8f; font-size: 11px; text-align: center; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
+
+@media (max-width: 780px) {
+  .page-shell { width: min(94vw, 560px); }
+  .topbar { padding: 0 4vw; }
+  .topbar-caption { display: none; }
+  .hero { padding: 48px 0 30px; }
+  .login-panel, .catalog-grid { grid-template-columns: 1fr; }
+  .login-panel { gap: 16px; padding: 24px; }
+  .list-heading { align-items: flex-start; flex-direction: column; }
+  .filter-form { width: 100%; }
+  .filter-form input { flex: 1; width: auto; }
+  .movie-card { align-items: flex-start; flex-direction: column; }
+}
