@@ -3,6 +3,7 @@
   const loginPanel = document.querySelector("#login-panel");
   const catalogPanel = document.querySelector("#catalog-panel");
   const loginForm = document.querySelector("#login-form");
+  const loginStatus = document.querySelector("#login-status");
   const movieForm = document.querySelector("#movie-form");
   const movieList = document.querySelector("#movie-list");
   const statusMessage = document.querySelector("#status-message");
@@ -42,6 +43,11 @@
   function showMessage(message, isError = false) {
     statusMessage.textContent = message;
     statusMessage.classList.toggle("error", isError);
+  }
+
+  function showLoginMessage(message, isError = false) {
+    loginStatus.textContent = message;
+    loginStatus.classList.toggle("error", isError);
   }
 
   function setAuthenticated(isAuthenticated) {
@@ -130,7 +136,7 @@
 
   loginForm.addEventListener("submit", async (event) => {
     event.preventDefault();
-    showMessage("Verificando acceso…");
+    showLoginMessage("Verificando acceso…");
     try {
       const result = await request("/login", {
         method: "POST",
@@ -141,10 +147,11 @@
       });
       token = result.token;
       loginForm.reset();
+      showLoginMessage("");
       setAuthenticated(true);
       await loadMovies();
     } catch (error) {
-      showMessage(error.message, true);
+      showLoginMessage(error.message, true);
     }
   });
 
